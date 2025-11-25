@@ -1,0 +1,72 @@
+body {
+    color: white;
+    background: #0b0033; /* azul escuro profundo */
+    margin: 0px;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px;
+}
+
+header {
+    border-bottom: solid 2px #a855ff; /* roxo neon */
+    padding: 20px;
+    font-size: 32px;
+    color: #a855ff;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.chamada {
+    background: linear-gradient(135deg, #4c00ff, #aa00ff);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 40px;
+    color: #f3e6ff;
+}
+
+p {
+    font-size: 20px;
+    color: #e3c8ff;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria h2 {
+    color: #a855ff;
+    margin-bottom: 15px;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria-videos img {
+    opacity: 0.6;
+    height: 200px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 3px solid #a855ff;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #a855ff;
+}
